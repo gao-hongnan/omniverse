@@ -13,6 +13,12 @@ kernelspec:
     display_name: Python 3
     language: python
     name: python3
+myst:
+    html_meta:
+        "description lang=en": >-
+            Full fine-tuning of a model with 175 billion weights updates every
+            one of them. LoRA freezes them and trains small low-rank matrices
+            instead. The math behind it.
 ---
 
 # Concept

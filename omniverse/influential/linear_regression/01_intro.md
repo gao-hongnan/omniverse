@@ -13,6 +13,12 @@ kernelspec:
     display_name: Python 3
     language: python
     name: python3
+myst:
+    html_meta:
+        "description lang=en": >-
+            Linear regression predicts a number from a vector of inputs. This
+            chapter takes the probabilistic view: the expected output is a
+            linear function of the inputs.
 ---
 
 # Linear Regression

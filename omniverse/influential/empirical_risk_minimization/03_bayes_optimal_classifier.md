@@ -1,3 +1,12 @@
+---
+myst:
+    html_meta:
+        "description lang=en": >-
+            The Bayes classifier picks the most probable class for each input,
+            and no other classifier has a lower true risk. The catch: it needs
+            the true distribution.
+---
+
 # Bayes Optimal Classifier
 
 [![Twitter Handle](https://img.shields.io/badge/Twitter-@gaohongnan-blue?style=social&logo=twitter)](https://twitter.com/gaohongnan)

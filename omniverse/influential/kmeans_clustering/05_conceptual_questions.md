@@ -1,3 +1,12 @@
+---
+myst:
+    html_meta:
+        "description lang=en": >-
+            Why the cost of K-means never goes up: assign each point to its
+            nearest center, move each center to the mean of its points, and
+            neither step can hurt.
+---
+
 # Conceptual Questions
 
 [![Twitter Handle](https://img.shields.io/badge/Twitter-@gaohongnan-blue?style=social&logo=twitter)](https://twitter.com/gaohongnan)
