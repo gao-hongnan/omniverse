@@ -1,3 +1,12 @@
+---
+myst:
+    html_meta:
+        "description lang=en": >-
+            Can a model say anything about data it has never seen? From
+            Hoeffding’s inequality and the PAC framework to the growth function
+            and the VC dimension.
+---
+
 # Concept: Learning Theory
 
 [![Twitter Handle](https://img.shields.io/badge/Twitter-@gaohongnan-blue?style=social&logo=twitter)](https://twitter.com/gaohongnan)

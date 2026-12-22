@@ -1,3 +1,12 @@
+---
+myst:
+    html_meta:
+        "description lang=en": >-
+            Questions about the machine learning framework: why the joint
+            distribution fixes the conditional one, and further reading on PCA,
+            loss functions and K-means.
+---
+
 # FAQ: The Machine Learning Framework
 
 [![Twitter Handle](https://img.shields.io/badge/Twitter-@gaohongnan-blue?style=social&logo=twitter)](https://twitter.com/gaohongnan)

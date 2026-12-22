@@ -1,3 +1,12 @@
+---
+myst:
+    html_meta:
+        "description lang=en": >-
+            What is a loss function, formally? A map from a data point, its
+            label and a hypothesis to a non-negative number, and why that map is
+            a random variable.
+---
+
 # Concept: Loss Functions
 
 [![Twitter Handle](https://img.shields.io/badge/Twitter-@gaohongnan-blue?style=social&logo=twitter)](https://twitter.com/gaohongnan)

@@ -13,6 +13,12 @@ kernelspec:
     display_name: Python 3
     language: python
     name: python3
+myst:
+    html_meta:
+        "description lang=en": >-
+            LeetCode 438 in Python: slide a window over the string and compare
+            letter counts in two hash maps to find every position where an
+            anagram starts.
 ---
 
 # Find All Anagrams in a String

@@ -1,3 +1,12 @@
+---
+myst:
+    html_meta:
+        "description lang=en": >-
+            Is the learning problem solvable? What it takes for the error on the
+            training samples to stay close to the true error with high
+            probability.
+---
+
 # Is The Learning Problem Solvable?
 
 [![Twitter Handle](https://img.shields.io/badge/Twitter-@gaohongnan-blue?style=social&logo=twitter)](https://twitter.com/gaohongnan)
